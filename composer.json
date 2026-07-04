@@ -1,0 +1,11 @@
+{
+    "name": "emedicvault/secure-subsystem",
+    "description": "SECR4483 / SCSR4483 Secure Programming Refactored Architecture",
+    "type": "project",
+    "autoload": {
+        "files": ["crypto_vault.php", "db_config.php"]
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0 || ^10.0"
+    }
+}

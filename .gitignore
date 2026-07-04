@@ -1,0 +1,12 @@
+# Exclude Environment Configurations Containing Master Secrets
+.env
+.env.local
+.env.*.local
+
+# Exclude Dependencies and Build Directories
+/vendor/
+
+# Exclude Logs and Temporary Data
+*.log
+scratch/
+.phpunit.cache/
